@@ -1,6 +1,6 @@
 ![Portada](https://github.com/anavillanuevaurjc/LTAW-Practicas/blob/main/P0/Wiki/portada.jpg)
 
-# Índice 
+ # Índice
 
 1. [Práctica 0](https://github.com/anavillanuevaurjc/LTAW-Practicas/tree/main/P0)
 
@@ -30,9 +30,9 @@
 * ### Aficiones
 
   * Bailarina del Real Conservatorio Profesional de Danza 
-    * [Real Conservatorio Profesional de Danza](https://rcpdmariemma.com/)
+    * [_Real Conservatorio Profesional de Danza_](https://rcpdmariemma.com/)
   * Senderismo
-    * [Rutas en Madrid](https://www.sensacionrural.es/blog/rutas-senderismo-madrid/)
+    * [_Rutas en Madrid_](https://www.sensacionrural.es/blog/rutas-senderismo-madrid/)
 
 
 # Detalles técnicos 
@@ -46,8 +46,3 @@
 # Licencia 
 
 ![Licencia](https://github.com/anavillanuevaurjc/LTAW-Practicas/blob/main/P0/Wiki/licencia.png)
-
-
-
-* Texto en negrita y en cursiva
-
