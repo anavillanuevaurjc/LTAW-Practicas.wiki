@@ -1,8 +1,26 @@
-Crea la wiki asociada a tu repositorio LTAW-Practicas. La página principal de esta wiki deberá contener la siguiente información, divida en apartados independientes:
-
+**No puedo introducir imagen de portada
+![](https://github.com/anavillanuevaurjc/LTAW-Practicas/blob/main/P0/Wiki/portado.jpg)
 -Portada o cabecera general (para saber en qué lugar de la wiki estamos)
 
--Índice de contenido: Enlaces a las diferentes secciones de la página principal
+
+Índice 
+
+[Práctica 0](https://github.com/anavillanuevaurjc/LTAW-Practicas/tree/main/P0)
+
+[Práctica 1](https://github.com/anavillanuevaurjc/LTAW-Practicas/tree/main/P1)
+
+[Práctica 2](https://github.com/anavillanuevaurjc/LTAW-Practicas/tree/main/P2)
+
+[Práctica 3](https://github.com/anavillanuevaurjc/LTAW-Practicas/tree/main/P3)
+
+[Práctica 4](https://github.com/anavillanuevaurjc/LTAW-Practicas/tree/main/P4)
+
+[Práctica 5](https://github.com/anavillanuevaurjc/LTAW-Practicas/tree/main/P5)
+
+
+CV 
+
+
 
 -Breve CV sobre ti (no pongas datos personales), pero sí puedes poner enlaces a tus redes sociales u otras páginas personales
 
