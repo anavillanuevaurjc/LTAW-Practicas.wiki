@@ -30,6 +30,15 @@ CV
 
   * Profesora particular 
   * Camarera de eventos VIP
+* Aficiones
+
+  * Bailarina del Real Conservatorio Profesional de Danza 
+    * [Real Conservatorio Profesional de Danza](https://rcpdmariemma.com/)
+  * Senderismo
+    * [Rutas en Madrid](https://www.sensacionrural.es/blog/rutas-senderismo-madrid/)
+
+
+
 
 
 Detalles técnicos 
@@ -42,7 +51,6 @@ Detalles técnicos
 
 
 
--Panel lateral índice, desde el que se irán poniendo los enlaces a las documentaciones de las prácticas
 
 -Enlaces: Recopilación de enlaces externos que consideres imporatntes, relacionados con la información contenida en esta página principal
 
