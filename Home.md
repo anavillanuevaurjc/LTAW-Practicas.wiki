@@ -20,9 +20,21 @@
 
 CV 
 
+* Nombre: 
+
+  * Ana Villanueva
+* Formación: 
+
+  * Ingeniera de sistemas audiovisuales y multimedia 
+* Experiencia profesional:
+
+  * Profesora particular 
+  * Camarera de eventos VIP
 
 
--Breve CV sobre ti (no pongas datos personales), pero sí puedes poner enlaces a tus redes sociales u otras páginas personales
+Detalles técnicos 
+
+
 
 -Descripción técnica del equipo que estás usando para la realización de las prácticas: Hardware, S.O, periféricos...
 
