@@ -45,6 +45,8 @@ En este archivo nos encontraremos lo siguiente:
 9. Activación del servidor
 
 # Manual de usuario
+![Página principal](https://github.com/anavillanuevaurjc/LTAW-Practicas/blob/main/P0/Wiki/p%C3%A1ginaweb1.png)
+
 Seguir los siguiente pasos:
 1. Abrir un terminal 
 * Integrado en VSCode
