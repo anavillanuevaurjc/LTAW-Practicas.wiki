@@ -40,8 +40,8 @@ En este archivo nos encontraremos lo siguiente:
 5. Creación del nombre del recurso mediante la adición de '.' a myURL.pathname 
 * Permite la búsqueda
 * Del fichero a devolver, extraemos su extensión, par comprobar que tipo de dato es, y asignarle un tipo de mime.
-6. Tras esto, haciendo uso del modulo fs y de su método readFyle con una función de retrollamada, hacemos control de si la página es encontrada, mensaje de 200 OK, o si no lo es, mensaje de 404 NOT FOUND en la cabecera, usando res.writeHead().
-7. Devolvera el tipo de recurso solicitado en función de su mime, en el campo Content-Type de la cabecera, y escribiendo los datos con res.write() y terminando con res.end()
+6. Tras esto, haciendo uso del modulo fs y de su método readFyle con una función de retrollamada, hacemos control de si la página es encontrada, mensaje de 200 OK, o si no lo es, mensaje de 404 NOT FOUND en la cabecera, usando _res.writeHead()._
+7. Devolvera el tipo de recurso solicitado en función de su mime, en el campo Content-Type de la cabecera, y escribiendo los datos con _res.write()_ y terminando con _res.end()_
 9. Activación del servidor
 
 # Manual de usuario
