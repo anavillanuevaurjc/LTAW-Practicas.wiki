@@ -45,3 +45,21 @@ En este archivo nos encontraremos lo siguiente:
 9. Activación del servidor
 
 # Manual de usuario
+Seguir los siguiente pasos:
+1. Abrir un terminal 
+* Integrado en VSCode
+* No integrado en VSCode
+2. Escribir en el terminal:
+* node tienda.js
+3. Abrir navegador
+* Firefox
+* Chrome
+4. Introducir en el navegador la dirección IP 127.0.0.1 seguida del puerto 9090
+* 127.0.0.1:9090
+5. En caso de no visualizar la página web correctamente repita los pasos anteriores
+6. Pulsar en el enlace del producto que desee visionar
+* Amaia
+* Foster the people
+* Supersubmarina 
+7. Una vez realizado el click podrá visualizarse la página 
+8. En caso de que desee volver a la página inicial pulse en la imagen del disco  
