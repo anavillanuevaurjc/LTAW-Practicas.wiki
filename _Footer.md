@@ -13,6 +13,7 @@ Compuesto por:
 * Página extra -> p1.html
 * Página extra -> p2.html
 * Página extra -> p3.html 
+* Página error -> error.html
 * Hoja de estilos -> tienda.css
 * Servidor -> tienda.js 
 Los ficheros .html estan compuestos por:
@@ -23,5 +24,24 @@ Los ficheros .html estan compuestos por:
   * Composición estetica de las diferentes páginas
 
 ### Back end 
+En diseño de software el back end es la parte que procesa la entrada desde el front end.
+
+En nuestro caso, esta compuesta por un único archivo de JavaScript llamado tienda.js , que lo ejecutaremos con node.js.
+
+En este archivo nos encontraremos lo siguiente:
+
+1. Importación módulos --> http fs url 
+2. Indicación del puerto de escucha del servidor --> 9090
+3. Creación del servidor mediante el módulo http con el método createServer con una función de retrollamada 
+* req --> solicitud
+* res --> respuesta
+4. Extraccióndel recurso 
+* Comprobación del recurso, es decir, si es el raíz '/' se pasa el fichero 'index.html', en caso contrario --> 
+5. Creación del nombre del recurso mediante la adición de '.' a myURL.pathname 
+* Permite la búsqueda
+* Del fichero a devolver, extraemos su extensión, par comprobar que tipo de dato es, y asignarle un tipo de mime.
+6. Tras esto, haciendo uso del modulo fs y de su método readFyle con una función de retrollamada, hacemos control de si la página es encontrada, mensaje de 200 OK, o si no lo es, mensaje de 404 NOT FOUND en la cabecera, usando res.writeHead().
+7. Devolvera el tipo de recurso solicitado en función de su mime, en el campo Content-Type de la cabecera, y escribiendo los datos con res.write() y terminando con res.end()
+9. Activación del servidor
 
 # Manual de usuario
