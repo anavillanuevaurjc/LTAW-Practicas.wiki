@@ -5,6 +5,7 @@ Entre los elementos utiles encontremos:
 * Archivos HTML
 * Archivo CSS
 * Archivo JS 
+
 El proyecto consiste en crear una tienda de discos donde nos ocuparemos del front-end y el back-end.
 ### Front end
 Nos encontramos ante la parte que interactua con el usuario.
@@ -13,9 +14,18 @@ Compuesto por:
 * Página extra -> p1.html
 * Página extra -> p2.html
 * Página extra -> p3.html 
-* Página error -> error.html
+* Página extra -> add_product.html
+* Página extra -> error.html
+* Página extra -> from-shop.html
+* Página extra -> from-user.html 
+* Página error -> login-user.html
+* Página extra -> p1cookie.html
+* Página extra -> p2cookie.html
+* Página extra -> p3cookie.html
+* Página extra -> respuesta_carrito.html 
+* Página error -> respuesta_login.html
 * Hoja de estilos -> tienda.css
-* Servidor -> tienda.js 
+* Servidor -> tienda.js + cliente.js
 Los ficheros .html estan compuestos por:
 * Cabecera 
   * El formato de texto, en este caso UTF-8.
