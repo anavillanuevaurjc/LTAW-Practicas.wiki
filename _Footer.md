@@ -5,6 +5,7 @@ Entre los elementos utiles encontremos:
 * Archivos HTML
 * Archivo CSS
 * Archivo JS 
+* Archivos JSON
 
 El proyecto consiste en crear una tienda de discos donde nos ocuparemos del front-end y el back-end.
 ### Front end
@@ -15,16 +16,17 @@ Compuesto por:
 * Página extra -> p2.html
 * Página extra -> p3.html 
 * Página extra -> add_product.html
-* Página extra -> error.html
-* Página extra -> from-shop.html
-* Página extra -> from-user.html 
-* Página error -> login-user.html
 * Página extra -> p1cookie.html
 * Página extra -> p2cookie.html
 * Página extra -> p3cookie.html
+* Página extra -> from-shop.html
 * Página extra -> respuesta_carrito.html 
+* Página extra -> from-user.html 
+* Página error -> login-user.html
 * Página error -> respuesta_login.html
+* Página extra -> error.html
 * Hoja de estilos -> tienda.css
+* Hoja JSON -> tienda.json
 * Servidor -> tienda.js + cliente.js
 Los ficheros .html estan compuestos por:
 * Cabecera 
@@ -36,7 +38,7 @@ Los ficheros .html estan compuestos por:
 ### Back end 
 En diseño de software el back end es la parte que procesa la entrada desde el front end.
 
-En nuestro caso, esta compuesta por un único archivo de JavaScript llamado tienda.js , que lo ejecutaremos con node.js.
+En nuestro caso, esta compuesta por un único archivo de JavaScript llamado tienda.js , que lo ejecutaremos con node.js. Aunque también se usará un archivo cliente.js para realizar búsquedas.
 
 En este archivo nos encontraremos lo siguiente:
 
