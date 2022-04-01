@@ -48,6 +48,7 @@ En este archivo nos encontraremos lo siguiente:
 * usuarios 
 * pedidos 
 ![](https://github.com/anavillanuevaurjc/LTAW-Practicas/blob/main/P2/Wiki/js2.png)
+
 3.1 Creación de un nuevo Json que contiene unicamente el nombre de los productos 
 
 3.2 Lectura de un fichero Json en el que se introducen las búsquedas realizadas 
@@ -62,8 +63,12 @@ En este archivo nos encontraremos lo siguiente:
 6. Si se trata de la petición carrito nos encontramos ante la compra 
 * Tomamos el usuario y el producto de las cookies 
 * Tomamos la dirección y la tarjeta del formulario recibido
-** Si alguno de los parametros esta vacio no será válido 
+* Si alguno de los parametros esta vacio no será válido 
+* Si todos los parametros han sido rellenados se introducirá un nuevo objeto en el Json con los datos indicados 
+
+Nota: Los contadores utilizados son necesarios para personalizar los HTML
 ![](https://github.com/anavillanuevaurjc/LTAW-Practicas/blob/main/P2/Wiki/js6.png)
+
 
 
 
