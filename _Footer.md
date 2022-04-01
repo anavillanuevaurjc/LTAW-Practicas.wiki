@@ -48,6 +48,10 @@ En este archivo nos encontraremos lo siguiente:
 * usuarios 
 * pedidos 
 ![](https://github.com/anavillanuevaurjc/LTAW-Practicas/blob/main/P2/Wiki/js2.png)
+3.1 Creación de un nuevo Json que contiene unicamente el nombre de los productos 
+3.2 Lectura de un fichero Json en el que se introducen las búsquedas realizadas 
+![](https://github.com/anavillanuevaurjc/LTAW-Practicas/blob/main/P2/Wiki/js3.png)
+
 
 
 # Manual de usuario
