@@ -90,9 +90,39 @@ Nota: Los contadores utilizados son necesarios para personalizar los HTML
 10.3. Si nos encontramos ante './busqueda' se ha de comprobar si el ultimo elemento del Json de busquedas se corresponde con uno de los tres productos para lograr enviarlo a la página propia del producto y obtener sus datos del Json
 ![](https://github.com/anavillanuevaurjc/LTAW-Practicas/blob/main/P2/Wiki/js14.png)
 ![](https://github.com/anavillanuevaurjc/LTAW-Practicas/blob/main/P2/Wiki/js15.png)
-11.
-12.
+11. Lectura asíncrona
+11.1. Página principal 
+* Adición de espacio en blanco en el fichero Json de búsquedas, ya que el usuario debe introducir el producto deseado 
+* Sesión no inicializada
 
+** cookie no definida 
+
+* Sesión inicializada
+
+** cookie definida o contadorA != 0
+
+![](https://github.com/anavillanuevaurjc/LTAW-Practicas/blob/main/P2/Wiki/js16.png)
+11.2. Páginas de los productos
+* Se ha de modificar el HTML con la información del Json
+![](https://github.com/anavillanuevaurjc/LTAW-Practicas/blob/main/P2/Wiki/js17.png)
+11.3. Login 
+* Si se ha realizado correctamente nos llevara a la página principal con mensaje personalizado, pero en caso contrario volveremos a la página login 
+![](https://github.com/anavillanuevaurjc/LTAW-Practicas/blob/main/P2/Wiki/js18.png)
+11.4. Adición del producto al carrito mediante cookies
+* Se ha de tener en cuenta si la cookie usuario es distinta de null 
+> * cookie == null -> Mensaje personalizado
+> * cookie != null -> Mensaje personalizado 
+![](https://github.com/anavillanuevaurjc/LTAW-Practicas/blob/main/P2/Wiki/js19.png)
+11.5. Proceso de compra
+* En el formulario se ha de indicar el usuario y el producto, por tanto, si no hay cookies de usuario y producto no hay mensaje
+![](https://github.com/anavillanuevaurjc/LTAW-Practicas/blob/main/P2/Wiki/js20.png)
+11.6. Respuesta al fichero de compra
+* El contadorC permite determinar si todos los parametros de la compra han sido dados 
+![](https://github.com/anavillanuevaurjc/LTAW-Practicas/blob/main/P2/Wiki/js21.png)
+11.7. Mensaje
+![](https://github.com/anavillanuevaurjc/LTAW-Practicas/blob/main/P2/Wiki/js22.png)
+11.8. Mensaje 
+![](https://github.com/anavillanuevaurjc/LTAW-Practicas/blob/main/P2/Wiki/js23.png)
 
 
 # Manual de usuario
