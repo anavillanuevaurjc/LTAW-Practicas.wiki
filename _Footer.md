@@ -77,7 +77,7 @@ Nota: Los contadores utilizados son necesarios para personalizar los HTML
 9. Antes de la lectura en ciertos HTML son necesarios datos tomados en el Json 
 * Páginas individuales de los productos 
 * Formulario de compra 
-** Si hay cookies de usuario y producto podrá optarse a realizar la compra, en caso contrario no
+> * Si hay cookies de usuario y producto podrá optarse a realizar la compra, en caso contrario no
 ![](https://github.com/anavillanuevaurjc/LTAW-Practicas/blob/main/P2/Wiki/js11.png)
 ![](https://github.com/anavillanuevaurjc/LTAW-Practicas/blob/main/P2/Wiki/js12.png)
 10. Las búsquedas depende de 3 filenames
@@ -95,32 +95,39 @@ Nota: Los contadores utilizados son necesarios para personalizar los HTML
 * Adición de espacio en blanco en el fichero Json de búsquedas, ya que el usuario debe introducir el producto deseado 
 * Sesión no inicializada
 
-** cookie no definida 
+> * cookie no definida 
 
 * Sesión inicializada
 
-** cookie definida o contadorA != 0
+> * cookie definida o contadorA != 0
 
 ![](https://github.com/anavillanuevaurjc/LTAW-Practicas/blob/main/P2/Wiki/js16.png)
+
 11.2. Páginas de los productos
 * Se ha de modificar el HTML con la información del Json
 ![](https://github.com/anavillanuevaurjc/LTAW-Practicas/blob/main/P2/Wiki/js17.png)
+
 11.3. Login 
 * Si se ha realizado correctamente nos llevara a la página principal con mensaje personalizado, pero en caso contrario volveremos a la página login 
 ![](https://github.com/anavillanuevaurjc/LTAW-Practicas/blob/main/P2/Wiki/js18.png)
+
 11.4. Adición del producto al carrito mediante cookies
 * Se ha de tener en cuenta si la cookie usuario es distinta de null 
 > * cookie == null -> Mensaje personalizado
 > * cookie != null -> Mensaje personalizado 
 ![](https://github.com/anavillanuevaurjc/LTAW-Practicas/blob/main/P2/Wiki/js19.png)
+
 11.5. Proceso de compra
 * En el formulario se ha de indicar el usuario y el producto, por tanto, si no hay cookies de usuario y producto no hay mensaje
 ![](https://github.com/anavillanuevaurjc/LTAW-Practicas/blob/main/P2/Wiki/js20.png)
+
 11.6. Respuesta al fichero de compra
 * El contadorC permite determinar si todos los parametros de la compra han sido dados 
 ![](https://github.com/anavillanuevaurjc/LTAW-Practicas/blob/main/P2/Wiki/js21.png)
+
 11.7. Mensaje
 ![](https://github.com/anavillanuevaurjc/LTAW-Practicas/blob/main/P2/Wiki/js22.png)
+
 11.8. Mensaje 
 ![](https://github.com/anavillanuevaurjc/LTAW-Practicas/blob/main/P2/Wiki/js23.png)
 
