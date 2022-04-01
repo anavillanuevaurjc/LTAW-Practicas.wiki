@@ -49,8 +49,21 @@ En este archivo nos encontraremos lo siguiente:
 * pedidos 
 ![](https://github.com/anavillanuevaurjc/LTAW-Practicas/blob/main/P2/Wiki/js2.png)
 3.1 Creación de un nuevo Json que contiene unicamente el nombre de los productos 
+
 3.2 Lectura de un fichero Json en el que se introducen las búsquedas realizadas 
 ![](https://github.com/anavillanuevaurjc/LTAW-Practicas/blob/main/P2/Wiki/js3.png)
+4. Creación del servidor e inicialización de variables
+![](https://github.com/anavillanuevaurjc/LTAW-Practicas/blob/main/P2/Wiki/js4.png)
+5.1 Si se trata del documento raíz se obtienen sus contenidos
+
+5.2 Si se trata de la petición procesar nos encontramos ante el Login 
+* Usamos un contador para determinar si el login se ha realizado correctamente 
+![](https://github.com/anavillanuevaurjc/LTAW-Practicas/blob/main/P2/Wiki/js5.png)
+6. Si se trata de la petición carrito nos encontramos ante la compra 
+* Tomamos el usuario y el producto de las cookies 
+* Tomamos la dirección y la tarjeta del formulario recibido
+** Si alguno de los parametros esta vacio no será válido 
+![](https://github.com/anavillanuevaurjc/LTAW-Practicas/blob/main/P2/Wiki/js6.png)
 
 
 
