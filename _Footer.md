@@ -68,7 +68,18 @@ En este archivo nos encontraremos lo siguiente:
 
 Nota: Los contadores utilizados son necesarios para personalizar los HTML
 ![](https://github.com/anavillanuevaurjc/LTAW-Practicas/blob/main/P2/Wiki/js6.png)
-
+7. Si se trata de la petición acceso nos encontramos ante el registro 
+* Inscripción correcta (Todos los parametros son resibidos) -> Se creará nuevo objeto en el Json y se introducirá la información del usuario
+* Inscripción incorrecta (No todos los parametros son recibidos)
+![](https://github.com/anavillanuevaurjc/LTAW-Practicas/blob/main/P2/Wiki/js9.png)
+8. Troceado del resto del HTML que no sean el Index y peticiones GET
+![](https://github.com/anavillanuevaurjc/LTAW-Practicas/blob/main/P2/Wiki/js10.png)
+9. Antes de la lectura en ciertos HTML son necesarios datos tomados en el Json 
+* Páginas individuales de los productos 
+* Formulario de compra 
+** Si hay cookies de usuario y producto podrá optarse a realizar la compra, en caso contrario no
+![](https://github.com/anavillanuevaurjc/LTAW-Practicas/blob/main/P2/Wiki/js11.png)
+![](https://github.com/anavillanuevaurjc/LTAW-Practicas/blob/main/P2/Wiki/js12.png)
 
 
 
