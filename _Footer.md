@@ -41,20 +41,14 @@ En diseño de software el back end es la parte que procesa la entrada desde el f
 En nuestro caso, esta compuesta por un único archivo de JavaScript llamado tienda.js , que lo ejecutaremos con node.js. Aunque también se usará un archivo cliente.js para realizar búsquedas.
 
 En este archivo nos encontraremos lo siguiente:
+1. Importación de los modulos necesarios 
+![](https://github.com/anavillanuevaurjc/LTAW-Practicas/blob/main/P2/Wiki/js1.png)
+ 2. Importación del fichero .json con la información de siguiente información:
+* productos
+* usuarios 
+* pedidos 
+![](https://github.com/anavillanuevaurjc/LTAW-Practicas/blob/main/P2/Wiki/js2.png)
 
-1. Importación módulos --> http fs url 
-2. Indicación del puerto de escucha del servidor --> 9090
-3. Creación del servidor mediante el módulo http con el método createServer con una función de retrollamada 
-* req --> solicitud
-* res --> respuesta
-4. Extraccióndel recurso 
-* Comprobación del recurso, es decir, si es el raíz '/' se pasa el fichero 'index.html', en caso contrario --> 
-5. Creación del nombre del recurso mediante la adición de '.' a myURL.pathname 
-* Permite la búsqueda
-* Del fichero a devolver, extraemos su extensión, par comprobar que tipo de dato es, y asignarle un tipo de mime.
-6. Tras esto, haciendo uso del modulo fs y de su método readFyle con una función de retrollamada, hacemos control de si la página es encontrada, mensaje de 200 OK, o si no lo es, mensaje de 404 NOT FOUND en la cabecera, usando _res.writeHead()._
-7. Devolvera el tipo de recurso solicitado en función de su mime, en el campo Content-Type de la cabecera, y escribiendo los datos con _res.write()_ y terminando con _res.end()_
-9. Activación del servidor
 
 # Manual de usuario
 ![Página principal](https://github.com/anavillanuevaurjc/LTAW-Practicas/blob/main/P0/Wiki/p%C3%A1ginaweb1.png)
