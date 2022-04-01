@@ -80,6 +80,18 @@ Nota: Los contadores utilizados son necesarios para personalizar los HTML
 ** Si hay cookies de usuario y producto podrá optarse a realizar la compra, en caso contrario no
 ![](https://github.com/anavillanuevaurjc/LTAW-Practicas/blob/main/P2/Wiki/js11.png)
 ![](https://github.com/anavillanuevaurjc/LTAW-Practicas/blob/main/P2/Wiki/js12.png)
+10. Las búsquedas depende de 3 filenames
+
+10.1. Si nos encontramos antes './productos' hemos de observar en el array de productos y comparar los parametros introducidos por el usuario con el array de productos. En caso de encontrarse similitudes se introducirán en el Json de búsquedas 
+
+10.2. Si nos encontramos ante './cliente.js' se trata del javascript 
+![](https://github.com/anavillanuevaurjc/LTAW-Practicas/blob/main/P2/Wiki/js13.png)
+
+10.3. Si nos encontramos ante './busqueda' se ha de comprobar si el ultimo elemento del Json de busquedas se corresponde con uno de los tres productos para lograr enviarlo a la página propia del producto y obtener sus datos del Json
+![](https://github.com/anavillanuevaurjc/LTAW-Practicas/blob/main/P2/Wiki/js14.png)
+![](https://github.com/anavillanuevaurjc/LTAW-Practicas/blob/main/P2/Wiki/js15.png)
+11.
+12.
 
 
 
