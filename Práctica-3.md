@@ -28,8 +28,38 @@ Consituido por las páginas estaticas encontradas en la carpeta public y el java
     * Restauración a la situación inicial del display
 ![](https://github.com/anavillanuevaurjc/LTAW-Practicas/blob/main/P3/Wiki/chatjs1.png)
 ### Back end 
-Constituido por los ficheros javaScript.
-* chat.js
-
+Constituido por el siguiente fichero javaScript.
 * server.js 
+Pasos realizados:
+1. Importación de los módulos a utilizar
+* socket
+* http
+* express
+* colors
+2. Determinación del puerto en el que escucha el servidor
+3. Creación de un servidor web
+* Creación de una aplicación web mediante express()
+* Creación de un servidor asociado a la aplicación anterior
+* Creación del servidor de websockets (asociado al servidor web)
+4. Definición de los puntos de entrada de la aplicación web 
+* index.html
+5. Gestión de sockets io mediante eventos:
+   * Nueva conexión.
+   * Desconexión. 
+   * Mensaje. 
+Se dan dos tipos de mensajes:
+* Comunes a todos los clientes
+  * io.send(mensaje)
+* No comunes a todos los clientes -> Comandos
+  * socket.send(mensaje)
+Se dan cuatro tipos de comandos:
+* Los comandos empiezan por /
+  * /help
+  * /list
+  * /hello
+  * /date
+  * /otros <- Incorrecto
+![](https://github.com/anavillanuevaurjc/LTAW-Practicas/blob/main/P3/Wiki/server1.png)
+![](https://github.com/anavillanuevaurjc/LTAW-Practicas/blob/main/P3/Wiki/server2.png)
+![](https://github.com/anavillanuevaurjc/LTAW-Practicas/blob/main/P3/Wiki/server3.png)
 # Manual de usuario
