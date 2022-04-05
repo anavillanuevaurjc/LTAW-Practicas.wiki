@@ -79,4 +79,16 @@ Esta acción permite lanzar el servidor de la aplicación.
 ![](https://github.com/anavillanuevaurjc/LTAW-Practicas/blob/main/P3/Wiki/index2.png)
 * Chat tras pulsar 'Entrar'
 ![](https://github.com/anavillanuevaurjc/LTAW-Practicas/blob/main/P3/Wiki/chat2.png)
-5. 
+5. Envío de mensajes 
+Escribir los mensajes en la barra cuyo interior contiene el texto 'Escribir mensaje'.
+6. Tipos de mensajes
+Existen dos tipos de mensajes. 
+* Mensajes hacia el resto de integrantes del chat 
+* Mensajes hacia el servidor
+  * Todos aquellos mensajes que se inicialicen con '/'
+  * Debe tenerse en cuenta que todos los mensajes que comiencen por el caracter anterior serán interpretados como comandos hacia el servidor, es decir, que en caso de que no existan serán interpretados como mensajes no válidos hacia el servidor. 
+  * Comandos existentes 
+    * /help
+    * /list
+    * /date
+    * /hello
