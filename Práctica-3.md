@@ -63,3 +63,20 @@ Se dan cuatro tipos de comandos:
 ![](https://github.com/anavillanuevaurjc/LTAW-Practicas/blob/main/P3/Wiki/server2.png)
 ![](https://github.com/anavillanuevaurjc/LTAW-Practicas/blob/main/P3/Wiki/server3.png)
 # Manual de usuario
+Para el disfrute del chat se han de seguir los siguientes paso:
+1. Instalar en el PC, por el terminal, los siguientes paquetes de node que permiten el funcionamiento de la aplicación.
+* npm install websocket
+* npm install socket.io
+* npm install express
+* npm install colors 
+2. Ejecutar en el terminal el siguiente comando:
+* node server.js 
+Esta acción permite lanzar el servidor de la aplicación.
+3. Abrir navegador e introduce la dirección localhost (127.0.0.1) junto al puerto 9090 del siguiente modo:
+* 127.0.0.1:9090
+4. Para entrar al chat has de pulsar el botón que encontramos en la página principal
+* Página principal
+![](https://github.com/anavillanuevaurjc/LTAW-Practicas/blob/main/P3/Wiki/index2.png)
+* Chat tras pulsar 'Entrar'
+![](https://github.com/anavillanuevaurjc/LTAW-Practicas/blob/main/P3/Wiki/chat2.png)
+5. 
