@@ -18,6 +18,8 @@ __## DOCUMENTACION TECNICA
 
 ### INDEX.JS
 
+![](https://github.com/anavillanuevaurjc/LTAW-Practicas/blob/main/P4/wiki/9.png)
+
 ## MANUAL DE USUARIO 
 
 1. Instalar los siguientes paquetes de node en la ruta de la carpeta donde se encuentra la práctica:
