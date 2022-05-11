@@ -3,7 +3,13 @@
 ![](https://github.com/anavillanuevaurjc/LTAW-Practicas/blob/main/P4/wiki/4.png)
 ![](https://github.com/anavillanuevaurjc/LTAW-Practicas/blob/main/P4/wiki/5.png)
 
-
+* node_modules. Se encuentran los módulos instalados en node.
+* package-lock + package. Se encuentran las dependencias del programa.
+* main.js. Programa principal del procesado principal de la web (servidor).
+* public: Es exactamente igual que el de la Práctica 3.
+* index.html. Archivo html del proceso de renderizado.
+* index.js. Archivo js del proceso de renderizado.
+* index.css. Archivo css del proceso de renderizado.
 
 ## MANUAL DE USUARIO 
 
