@@ -134,16 +134,13 @@ io.on('connect', (socket) => {
     }
   });
 });
-
 //-- Lanzar el servidor HTTP
 //-- ¡Que empiecen los juegos de los WebSockets!
 server.listen(PUERTO);
 console.log("Escuchando en puerto: " + PUERTO);
-
 //------ Crear la app de electron ----
 electron.app.on('ready', () => {
     console.log("Evento Ready!");
-
     //-- Crear la ventana principal de nuestra aplicación
     win = new electron.BrowserWindow({
         width: 600,  //-- Anchura 
@@ -154,13 +151,10 @@ electron.app.on('ready', () => {
             nodeIntegration: true,
             contextIsolation: false
       }
-
     });
-
     //-- Cargar interfaz gráfica en HTML
     let fichero = "index.html"
     win.loadFile(fichero);
-
     //-- Obtener informacion a enviar al renderizador
     //-- Obtener versiones
     v_node = process.versions.node;
@@ -176,20 +170,16 @@ electron.app.on('ready', () => {
     dir_ip = ip.address();
     //-- Numero de usuario ya lo tenemos calculado
     //-- El puerto tambien
-
     //-- Reagrupar los datos a enviar
     let datos = [v_node, v_chrome, v_electron, arch, platform, direct,
                 dir_ip, PUERTO, fichero];
-
     //-- Esperar a que la página se cargue  con el evento 'ready-to-show'
     win.on('ready-to-show', () => {
         console.log("Enviando datos...");
         //-- send(nombre evento, mensaje)
         win.webContents.send('informacion', datos);
     });
-
 });
-
 //Mensajes recibidos del renderizado --------
 //-- Esperar a recibir los mensajes de botón apretado (Test)
 electron.ipcMain.handle('test', (event, msg) => {
