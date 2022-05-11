@@ -2,7 +2,7 @@
 
 ## MANUAL DE USUARIO 
 
-1. Lo primero de todo, debes instalar en tu ordenador los paquetes de node de los que depende el funcionamiento del Chat Server. Para ello mete la ruta de la carpeta donde se encuentra tu práctica en la shell y ejecuta los siguientes comandos:
+1. Instalar los siguientes paquetes de node en la ruta de la carpeta donde se encuentra la práctica:
 
 * npm i websocket
 * npm i socket.io
@@ -11,3 +11,12 @@
 * npm i electron
 * npm i ip
 * npm i process
+
+2. Tras la instalación de los paquetes, abrir el terminar integrado en VSCode y escribir el siguiente comando:
+
+* npm start electron
+
+3. Tras esto, se iniciará el servidor de nuestro servidor chat y se nos abrirá la aplicación electron, la cual contiene información extra.
+
+![](https://github.com/anavillanuevaurjc/LTAW-Practicas/blob/main/P4/wiki/1.png)
+
