@@ -11,6 +11,10 @@
 * index.js. Archivo js del proceso de renderizado.
 * index.css. Archivo css del proceso de renderizado.
 
+### MAIN.JS
+
+### INDEX.JS
+
 ## MANUAL DE USUARIO 
 
 1. Instalar los siguientes paquetes de node en la ruta de la carpeta donde se encuentra la práctica:
