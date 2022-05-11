@@ -29,3 +29,4 @@
 * Para otros clientes 
 * Para el servidor 
   * Aquellos que comienzan con '/' están destinados al servidor. Entre los comandos válidos se encuentran:
+    * El comando '/help' indica los comandos válidos y sus funcionalidades
