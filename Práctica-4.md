@@ -20,3 +20,12 @@
 
 ![](https://github.com/anavillanuevaurjc/LTAW-Practicas/blob/main/P4/wiki/1.png)
 
+4. Abrir un navegador e introducir la dirección IP (127.0.0.1) y el puerto donde se escucha el servidor (9090) en la URL 
+
+* 127.0.0.1:9090
+
+5. Una vez escritor los mensajes usar ENTER para enviar. Existen dos tipos de mensajes:
+
+* Para otros clientes 
+* Para el servidor 
+  * Aquellos que comienzan con '/' están destinados al servidor. Entre los comandos válidos se encuentran:
