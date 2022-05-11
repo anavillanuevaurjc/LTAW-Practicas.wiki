@@ -1,4 +1,8 @@
 ## DOCUMENTACION TECNICA
+1. Archivos necesarios
+![](https://github.com/anavillanuevaurjc/LTAW-Practicas/blob/main/P4/wiki/4.png)
+
+
 
 ## MANUAL DE USUARIO 
 
