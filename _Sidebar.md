@@ -7,6 +7,6 @@
 
 [Práctica 3](https://github.com/anavillanuevaurjc/LTAW-Practicas/wiki/Pr%C3%A1ctica-3)
 
-[Práctica 4](https://github.com/anavillanuevaurjc/LTAW-Practicas/tree/main/P4)
+[Práctica 4](https://github.com/anavillanuevaurjc/LTAW-Practicas/wiki/Pr%C3%A1ctica-4)
 
 [Práctica 5](https://github.com/anavillanuevaurjc/LTAW-Practicas/tree/main/P5)
