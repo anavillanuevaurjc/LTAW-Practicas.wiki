@@ -92,3 +92,11 @@ Existen dos tipos de mensajes.
     * /list
     * /date
     * /hello
+
+
+# Mejoras
+* Diferenciación de usuarios mediante el uso de nicknames
+* Sonido en el envío del mensaje
+
+![](https://github.com/anavillanuevaurjc/LTAW-Practicas/blob/main/P3/Wiki/mejora1.png)
+
