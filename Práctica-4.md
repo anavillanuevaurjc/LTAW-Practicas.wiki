@@ -57,3 +57,7 @@
 6. Pulsar el botón 'message' para enviar un mensaje desde el servidor
 
 ![](https://github.com/anavillanuevaurjc/LTAW-Practicas/blob/main/P4/wiki/3.png)
+
+## DOCUMENTACION TECNICA
+
+* QR que nos permite conectarnos
