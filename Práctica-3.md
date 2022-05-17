@@ -92,7 +92,8 @@ Existen dos tipos de mensajes.
     * /list
     * /date
     * /hello
-
+7. Indicar nickname
+Escribir el nick en la barra cuyo interior contiene el texto 'Introduce tu nick..' y enviar, ya que en caso contrario no será captado por el programa. En caso de que no indiques un nickname se usará el predeterminado, es decir, 'unknown'.
 
 # Mejoras
 * Diferenciación de usuarios mediante el uso de nicknames
