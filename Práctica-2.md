@@ -187,3 +187,9 @@ Nota: Para añadir al carrito es necesario estar registrado, ya que en caso cont
 * Contraseña
 ![](https://github.com/anavillanuevaurjc/LTAW-Practicas/blob/main/P2/Wiki/contra1.png)
 ![](https://github.com/anavillanuevaurjc/LTAW-Practicas/blob/main/P2/Wiki/contra2.png)
+
+
+
+# Licencia 
+
+![Licencia](https://github.com/anavillanuevaurjc/LTAW-Practicas/blob/main/P0/Wiki/licencia.png)
