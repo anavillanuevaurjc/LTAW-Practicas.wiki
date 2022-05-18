@@ -1,3 +1,11 @@
+![Portada](https://github.com/anavillanuevaurjc/LTAW-Practicas/blob/main/P0/Wiki/portada.jpg)
+
+ # Índice
+
+1. Documentación técnica
+
+2. Manual de usuario
+
 # Documentación técnica
 A continuación va a proceder a explicarse la creación de un chat. Los ficheros utilizados se encuentran en en el siguiente enlace:
 [P3](https://github.com/anavillanuevaurjc/LTAW-Practicas/tree/main/P3)
