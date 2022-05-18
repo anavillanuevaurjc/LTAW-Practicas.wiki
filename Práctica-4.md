@@ -6,6 +6,8 @@
 
 2. Manual de usuario
 
+3. Mejoras
+
 ## DOCUMENTACION TECNICA
 1. Archivos necesarios
 
@@ -67,6 +69,11 @@
 
 ![](https://github.com/anavillanuevaurjc/LTAW-Practicas/blob/main/P4/wiki/3.png)
 
-## DOCUMENTACION TECNICA
+## MEJORAS
 
 * QR que nos permite conectarnos
+
+
+# Licencia 
+
+![Licencia](https://github.com/anavillanuevaurjc/LTAW-Practicas/blob/main/P0/Wiki/licencia.png)
