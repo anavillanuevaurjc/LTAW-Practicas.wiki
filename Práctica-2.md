@@ -159,10 +159,11 @@ Seguir los siguiente pasos:
   * Nombre
   * Nombre usuario
   * Correo electronico
+  * Contraseña
 Nota: para un correcto registro es necesario que todos los parametros sean rellenados
 10. Login
 * En la página podemos, bajo las búsquedas, podemos encontrar un icono con un amarillo y morado. Si pulsamos sobre el nos llevará a la página de registro.
-* Unicamente es necesario introducir el nombre del usuario para acceder al mismo
+* Unicamente es necesario introducir el nombre del usuario y la contraseña para acceder al mismo
 Nota: si ya has accedido a tu usuario no podrás volver a la página de login 
 11. Búsquedas
 * Las búsquedas permiten localizar el producto que estamos buscando. En este caso nos muestra los productos de la página y una vez introducidos 2 caracteres que se asemejen a uno de los produtos podremos acceder a la página del mismo dando a enviar. 
@@ -172,3 +173,9 @@ Nota: Para añadir al carrito es necesario estar registrado, ya que en caso cont
 13. Compra
 * En la página podemos, bajo las búsquedas, podemos encontrar un icono con un carro. Si pulsamos sobre el nos llevará a la página de finalización de la compra. 
 * Si estamos registrados y el resto de parametros (producto, dirección de envío y tarjeta) han sido indicados podremos realizar la compra de manera satisfactoria y en caso contrario se nos indicará que no se ha podido.
+
+
+# Documentación tecnica
+* Contraseña
+![](https://github.com/anavillanuevaurjc/LTAW-Practicas/blob/main/P2/Wiki/contra1.png)
+![](https://github.com/anavillanuevaurjc/LTAW-Practicas/blob/main/P2/Wiki/contra2.png)
