@@ -6,6 +6,8 @@
 
 2. Manual de usuario
 
+3. Mejoras
+
 # Documentación técnica
 A continuación va a proceder a explicarse la creación de un chat. Los ficheros utilizados se encuentran en en el siguiente enlace:
 [P3](https://github.com/anavillanuevaurjc/LTAW-Practicas/tree/main/P3)
