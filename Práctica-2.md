@@ -6,6 +6,8 @@
 
 2. Manual de usuario
 
+3. Mejoras
+
 # Documentación tecnica
 
 Una vez te encuentres en la P1 de la carpeta LTAW encontrarás una gran cantidad de elementos, unicamente se han de tener en cuenta aquellos que no se encuentren en el interior de otra carpeta.
@@ -183,7 +185,7 @@ Nota: Para añadir al carrito es necesario estar registrado, ya que en caso cont
 * Si estamos registrados y el resto de parametros (producto, dirección de envío y tarjeta) han sido indicados podremos realizar la compra de manera satisfactoria y en caso contrario se nos indicará que no se ha podido.
 
 
-# Documentación tecnica
+# Mejoras
 * Contraseña
 ![](https://github.com/anavillanuevaurjc/LTAW-Practicas/blob/main/P2/Wiki/contra1.png)
 ![](https://github.com/anavillanuevaurjc/LTAW-Practicas/blob/main/P2/Wiki/contra2.png)
