@@ -73,3 +73,9 @@ Seguir los siguiente pasos:
 * Supersubmarina 
 7. Una vez realizado el click podrá visualizarse la página 
 8. En caso de que desee volver a la página inicial pulse en la imagen del disco  
+
+
+
+# Licencia 
+
+![Licencia](https://github.com/anavillanuevaurjc/LTAW-Practicas/blob/main/P0/Wiki/licencia.png)
