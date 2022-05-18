@@ -109,3 +109,7 @@ Escribir el nick en la barra cuyo interior contiene el texto 'Introduce tu nick.
 
 ![](https://github.com/anavillanuevaurjc/LTAW-Practicas/blob/main/P3/Wiki/mejora1.png)
 
+
+# Licencia 
+
+![Licencia](https://github.com/anavillanuevaurjc/LTAW-Practicas/blob/main/P0/Wiki/licencia.png)
