@@ -1,3 +1,11 @@
+![Portada](https://github.com/anavillanuevaurjc/LTAW-Practicas/blob/main/P0/Wiki/portada.jpg)
+
+ # Índice
+
+1. Documentación técnica
+
+2. Manual de usuario
+
 # Documentación técnica
 
 Una vez te encuentres en la P1 de la carpeta LTAW encontrarás una gran cantidad de elementos, unicamente se han de tener en cuenta aquellos que no se encuentren en el interior de otra carpeta.
