@@ -1,3 +1,11 @@
+![Portada](https://github.com/anavillanuevaurjc/LTAW-Practicas/blob/main/P0/Wiki/portada.jpg)
+
+ # Índice
+
+1. Documentación técnica
+
+2. Manual de usuario
+
 ## DOCUMENTACION TECNICA
 1. Archivos necesarios
 
